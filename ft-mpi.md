@@ -7,3 +7,8 @@ The initial website and user guide for the project :
  
 The new site of the project:  
  http://fault-tolerance.org/ulfm/ulfm-setup/
+
+
+###Running FT MPI application
+
+`mpirun -np 8 -am ft-enable-mpi ./test`
