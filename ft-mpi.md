@@ -11,6 +11,8 @@ The new site of the project:
  http://fault-tolerance.org/ulfm/ulfm-setup/
 
 
+
+The slide contains good introduction to ULFM - (http://www.mcs.anl.gov/~wbland/slides/2014-02-10_LLNL_MPI4FT_Presentation.pdf)
 ###Running FT MPI application
 
 `mpirun -np 8 -am ft-enable-mpi ./test`
