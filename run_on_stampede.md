@@ -35,3 +35,7 @@ Thr trailin '/' in path, tells rsync to copy the content of the file to destinat
 ### Submitting the job
 
     sbatch slurm.job
+
+### View job queue
+
+    showq -u <username>
