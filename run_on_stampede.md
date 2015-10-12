@@ -21,7 +21,7 @@ Thr trailin '/' in path, tells rsync to copy the content of the file to destinat
 	#SBATCH -n 32                 # Total number of mpi tasks requested
 	#SBATCH -t 00:10:00           # Run time (hh:mm:ss) - 1.5 hours
 
-	#SBATCH -A TG-CCR150014      # <-- Allocation name to charge job against
+	#SBATCH -A xxxxxxx      # <-- Allocation name to charge job against
 
 
 	make restartclean
