@@ -7,7 +7,7 @@
 
 netcdf install 
 
-`module load netcdf/4.3.2`
+`module load netcdf/4.3.2`  
  module save gtcenv
 
 
