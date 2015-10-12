@@ -30,3 +30,8 @@ Thr trailin '/' in path, tells rsync to copy the content of the file to destinat
 	cp phoenix.config.run phoenix.config
 
 	ibrun ./gtc
+
+
+### Submitting the job
+
+    sbatch slurm.job
