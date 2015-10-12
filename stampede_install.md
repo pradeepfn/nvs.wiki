@@ -8,14 +8,14 @@
 netcdf install 
 
 `module load netcdf/4.3.2`  
- module save gtcenv
+`module save gtcenv`
 
 
 ### compile code
 
-module restore gtcenv  
-make clean  
-make  
+`module restore gtcenv`    
+`make clean`    
+`make`    
 
 ### debug environment
 
