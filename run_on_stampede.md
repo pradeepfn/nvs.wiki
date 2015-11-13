@@ -36,6 +36,11 @@ Thr trailin '/' in path, tells rsync to copy the content of the file to destinat
 
     sbatch slurm.job
 
+
+### Run on one compute node for debugging
+
+idev -m 30
+
 ### View job queue
 
     showq -u <username>
