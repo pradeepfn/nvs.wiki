@@ -44,6 +44,7 @@ Thr trailin '/' in path, tells rsync to copy the content of the file to destinat
 ### View job queue
 
     showq -u <username>
+    scancel <jobid>
 
 
 ### Note
