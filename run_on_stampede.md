@@ -50,3 +50,8 @@ Thr trailin '/' in path, tells rsync to copy the content of the file to destinat
 ### Note
 
 Encountered some remote copy related issues with the latest mvapich2 (mvapich2/2.1) lib (recent upgrade in stampede). Using intel impi MPI libs instead solved the issue.
+
+
+### Intel MPU User Manual
+
+https://software.intel.com/sites/default/files/User_Guide_0.pdf
