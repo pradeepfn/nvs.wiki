@@ -51,6 +51,10 @@ Thr trailin '/' in path, tells rsync to copy the content of the file to destinat
 
 Encountered some remote copy related issues with the latest mvapich2 (mvapich2/2.1) lib (recent upgrade in stampede). Using intel impi MPI libs instead solved the issue.
 
+Intel libs gave some other error - it gives a RDMA copy limit related issue.
+
+I downgraded the MPI lib to mvapich2/2.1 => mvapich2/1.9. Things seems to be working
+
 
 ### Intel MPU User Manual
 
