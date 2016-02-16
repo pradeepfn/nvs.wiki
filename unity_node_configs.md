@@ -1,6 +1,6 @@
 ###The node configuration. Let me check on access.
 
-*12x Gigabyte Haswell Nodes
+* 12x Gigabyte Haswell Nodes
 *20c (10c x 2 socket), HT capable
 *64GB DDR4 DRAM
 *10Gb Ethernet (SolarFlare Open
